@@ -15,7 +15,7 @@ body {
   line-height: 1.55;
 }
 
-img, video {
+img {
   max-width: 100%;
 }
 
@@ -50,6 +50,14 @@ section {
   box-shadow: 6px 6px 0 #141414;
 }
 
+/* ===================== ÍCONO DE INSTAGRAM ===================== */
+.ig-icono {
+  width: 18px;
+  height: 18px;
+  vertical-align: middle;
+  margin-right: 6px;
+}
+
 /* ===================== ENCABEZADO ===================== */
 .encabezado {
   position: sticky;
@@ -62,7 +70,7 @@ section {
 
 .logo {
   display: inline-block;
-  width: 34%;
+  width: 30%;
   vertical-align: middle;
   color: #F6F4F0;
   font-size: 21px;
@@ -83,7 +91,7 @@ section {
 
 .menu {
   display: inline-block;
-  width: 65%;
+  width: 69%;
   vertical-align: middle;
   text-align: right;
 }
@@ -97,6 +105,7 @@ section {
 .menu li {
   display: inline-block;
   margin-left: 6px;
+  vertical-align: middle;
 }
 
 .menu a {
@@ -112,6 +121,23 @@ section {
 .menu a:hover {
   background-color: #C8F550;
   color: #141414;
+}
+
+.menu a.ig-enlace {
+  padding: 8px 15px;
+  border: 1.5px solid #B8A8FF;
+  background-color: #1F1F1F;
+  color: #B8A8FF;
+  font-weight: bold;
+}
+
+.menu a.ig-enlace:hover {
+  background-color: #B8A8FF;
+  color: #141414;
+}
+
+.menu a.ig-enlace span {
+  vertical-align: middle;
 }
 
 /* ===================== HERO CON IMAGEN ===================== */
@@ -200,8 +226,7 @@ section {
 #s1:checked ~ .slide1,
 #s2:checked ~ .slide2,
 #s3:checked ~ .slide3,
-#s4:checked ~ .slide4,
-#s5:checked ~ .slide5 {
+#s4:checked ~ .slide4 {
   display: block;
 }
 
@@ -227,12 +252,10 @@ section {
   padding: 16px;
 }
 
-.media-video video {
-  display: block;
-  width: 100%;
-  height: 440px;
-  background-color: #000000;
+.slide4 img {
   object-fit: contain;
+  background-color: #E5E0EA;
+  padding: 12px;
 }
 
 .slide figcaption {
@@ -290,8 +313,7 @@ section {
 #s1:checked ~ .puntos label[for="s1"],
 #s2:checked ~ .puntos label[for="s2"],
 #s3:checked ~ .puntos label[for="s3"],
-#s4:checked ~ .puntos label[for="s4"],
-#s5:checked ~ .puntos label[for="s5"] {
+#s4:checked ~ .puntos label[for="s4"] {
   background-color: #C8F550;
 }
 
@@ -412,7 +434,7 @@ section {
 
 /* ===================== PIE DE PÁGINA ===================== */
 .pie {
-  padding: 46px 8% 20px;
+  padding: 46px 8% 80px;
   background-color: #141414;
   color: #E5E2DC;
 }
@@ -439,6 +461,26 @@ section {
   color: #B8A8FF;
 }
 
+.pie a.pie-ig {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 6px 14px;
+  border: 1.5px solid #B8A8FF;
+  border-radius: 20px;
+  color: #B8A8FF;
+  font-weight: bold;
+  line-height: 1.4;
+}
+
+.pie a.pie-ig:hover {
+  background-color: #B8A8FF;
+  color: #141414;
+}
+
+.pie a.pie-ig span {
+  vertical-align: middle;
+}
+
 .derechos {
   margin-top: 30px;
   padding-top: 16px;
@@ -448,7 +490,33 @@ section {
   color: #9E9B95;
 }
 
-/* ===================== BOTÓN WHATSAPP ===================== */
+/* ===================== BOTONES FLOTANTES ===================== */
+.boton-ig-flotante {
+  position: fixed;
+  right: 22px;
+  bottom: 78px;
+  z-index: 100;
+  padding: 12px 20px;
+  border: 2px solid #141414;
+  border-radius: 30px;
+  background-color: #B8A8FF;
+  color: #141414;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 4px 4px 0 #141414;
+  transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+.boton-ig-flotante:hover {
+  background-color: #C8F550;
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 #141414;
+}
+
+.boton-ig-flotante span {
+  vertical-align: middle;
+}
+
 .whatsapp {
   position: fixed;
   right: 22px;
@@ -484,6 +552,10 @@ section {
     margin-top: 10px;
   }
 
+  .menu li {
+    margin: 3px;
+  }
+
   .tarjeta,
   .pie-col {
     display: block;
@@ -491,8 +563,7 @@ section {
     margin: 0 0 20px;
   }
 
-  .slide img,
-  .media-video video {
+  .slide img {
     height: 280px;
   }
 

@@ -8,7 +8,7 @@
 </head>
 <body>
 
-  <!-- ENCABEZADO: logo a la izquierda, menú a la derecha -->
+  <!-- ENCABEZADO: logo a la izquierda, menú e Instagram a la derecha -->
   <header class="encabezado">
     <a class="logo" href="index.html">
       <img src="IMG-20260604-WA0030.jpg" alt="Foto de perfil de Uli Carranco">
@@ -21,6 +21,16 @@
         <li><a href="#proyectos">Proyectos</a></li>
         <li><a href="#servicios">Servicios</a></li>
         <li><a href="#contacto">Contacto</a></li>
+        <li class="item-ig">
+          <a class="ig-enlace" href="https://www.instagram.com/uli.carranco19/" target="_blank" rel="noopener" aria-label="Instagram de Uli Carranco">
+            <svg class="ig-icono" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2.2"></rect>
+              <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2.2"></circle>
+              <circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"></circle>
+            </svg>
+            <span>@uli.carranco19</span>
+          </a>
+        </li>
       </ul>
     </nav>
   </header>
@@ -30,7 +40,7 @@
     <img class="foto-perfil" src="IMG-20260604-WA0030.jpg" alt="Retrato de Uli Carranco">
     <span class="etiqueta">Diseño Gráfico · Audiovisual · Ilustración</span>
     <h1>Uli Carranco</h1>
-    <p>Diseñador gráfico, realizador audiovisual e ilustrador. Creo identidades visuales, piezas para eventos y proyectos animados con estética editorial y carácter propio.</p>
+    <p>Diseñador gráfico, realizador audiovisual e ilustrador. Creo identidades visuales, piezas para eventos y proyectos ilustrados con estética editorial y carácter propio.</p>
     <div class="herramientas">
       <span>Illustrator</span>
       <span>Photoshop</span>
@@ -50,7 +60,6 @@
     <input type="radio" name="slider" id="s2">
     <input type="radio" name="slider" id="s3">
     <input type="radio" name="slider" id="s4">
-    <input type="radio" name="slider" id="s5">
 
     <!-- 2. Cada proyecto está en su slide -->
     <figure class="slide slide1">
@@ -87,25 +96,22 @@
     </figure>
 
     <figure class="slide slide4">
-      <div class="media-video">
-        <video controls preload="metadata" src="Oye, se te cayó... (1).mp4"></video>
-      </div>
+      <label for="s1">
+        <img src="uli gorilla.jpg" alt="Autorretrato estilo Gorillaz de Uli Carranco">
+      </label>
       <figcaption>
-        <span class="badge-slide">04 · Animación Stop-Motion</span>
-        <h2>Oye, se te cayó...</h2>
-        <p>Cortometraje animado en plastilina cuadro por cuadro, edición y montaje audiovisual.</p>
+        <span class="badge-slide">04 · Autorretrato Ilustrado</span>
+        <h2>Autorretrato Gorillaz</h2>
+        <p>Ilustración de autorretrato con estética inspirada en Gorillaz, trazos marcados y personalidad propia.</p>
       </figcaption>
     </figure>
-
-    
 
     <!-- 3. Puntos para ir a un proyecto en particular -->
     <nav class="puntos" aria-label="Selector de proyectos">
       <label for="s1" title="Manilla The Vago's Fest"></label>
       <label for="s2" title="Logo JOF Ropa Urbana"></label>
       <label for="s3" title="Logo FRESH"></label>
-      <label for="s4" title="Oye, se te cayó..."></label>
-     
+      <label for="s4" title="Autorretrato Gorillaz"></label>
     </nav>
   </section>
 
@@ -121,14 +127,14 @@
 
     <article class="tarjeta">
       <span class="icono">2</span>
-      <h3>Video &amp; Animación</h3>
-      <p>Edición, colorización en DaVinci Resolve, dirección de cámara y proyectos en stop-motion.</p>
+      <h3>Ilustración &amp; Personajes</h3>
+      <p>Autorretratos, estilo gráfico alternativo y arte digital con identidad visual marcada.</p>
     </article>
 
     <article class="tarjeta">
       <span class="icono">3</span>
-      <h3>Ilustración &amp; UI</h3>
-      <p>Ilustración digital en Krita y prototipado de interfaces visuales limpias en Figma.</p>
+      <h3>Edición &amp; UI</h3>
+      <p>Postproducción visual en DaVinci Resolve, ilustración en Krita y bocetos en Figma.</p>
     </article>
   </section>
 
@@ -153,7 +159,7 @@
   <footer class="pie">
     <section class="pie-col">
       <h3>Uli Carranco</h3>
-      <p>Diseño gráfico, audiovisual e ilustración con identidad propia.</p>
+      <p>Diseño gráfico, ilustración y creación visual con identidad propia.</p>
     </section>
     <nav class="pie-col">
       <h3>Enlaces</h3>
@@ -163,16 +169,8 @@
       <a href="#servicios">Servicios</a>
     </nav>
     <section class="pie-col">
-      <h3>Ubicación y Contacto</h3>
+      <h3>Redes y Ubicación</h3>
       <p>Tulcán, Carchi<br>Disponible para proyectos freelance</p>
-    </section>
-    <p class="derechos">© 2026 Uli Carranco. Todos los derechos reservados.</p>
-  </footer>
-
-  <!-- BOTÓN FLOTANTE DE WHATSAPP -->
-  <a class="whatsapp" href="https://w.app/ulicarranco" target="_blank" rel="noopener">
-    WhatsApp
-  </a>
-
-</body>
-</html>
+      <a class="pie-ig" href="https://www.instagram.com/uli.carranco19/" target="_blank" rel="noopener">
+        <svg class="ig-icono" viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="3" y="3" width="18" height="18" rx="5" ry="5" fill="none" stroke="currentColor" stroke-
