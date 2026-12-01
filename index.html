@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Uli Carranco — Portafolio</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- ENCABEZADO: logo a la izquierda, menú a la derecha -->
+  <header class="encabezado">
+    <a class="logo" href="index.html">
+      <img src="IMG-20260604-WA0030.jpg" alt="Foto de perfil de Uli Carranco">
+      Uli Carranco
+    </a>
+    <nav class="menu">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="#nosotros">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO CON IMAGEN: título h1 + párrafo + botón -->
+  <section class="hero" id="nosotros">
+    <img class="foto-perfil" src="IMG-20260604-WA0030.jpg" alt="Retrato de Uli Carranco">
+    <span class="etiqueta">Diseño Gráfico · Audiovisual · Ilustración</span>
+    <h1>Uli Carranco</h1>
+    <p>Diseñador gráfico, realizador audiovisual e ilustrador. Creo identidades visuales, piezas para eventos y proyectos animados con estética editorial y carácter propio.</p>
+    <div class="herramientas">
+      <span>Illustrator</span>
+      <span>Photoshop</span>
+      <span>DaVinci Resolve</span>
+      <span>Krita</span>
+      <span>Figma</span>
+    </div>
+    <a class="boton" href="#proyectos">Ver proyectos</a>
+  </section>
+
+  <!-- SLIDER: clic en la imagen o en los puntos para cambiar -->
+  <section class="slider" id="proyectos">
+    <h2 class="titulo-seccion">Proyectos destacados</h2>
+
+    <!-- 1. Los radios guardan qué proyecto se ve (están ocultos) -->
+    <input type="radio" name="slider" id="s1" checked>
+    <input type="radio" name="slider" id="s2">
+    <input type="radio" name="slider" id="s3">
+    <input type="radio" name="slider" id="s4">
+    <input type="radio" name="slider" id="s5">
+
+    <!-- 2. Cada proyecto está en su slide -->
+    <figure class="slide slide1">
+      <label for="s2">
+        <img src="E9347A2D-366D-4AC4-B5F0-9B28B88E91F4-export.png" alt="Diseño de manilla The Vago's fest Estación 3-18 Pase">
+      </label>
+      <figcaption>
+        <span class="badge-slide">01 · Diseño de Evento</span>
+        <h2>Manilla The Vago's Fest</h2>
+        <p>Diseño horizontal de pase para evento con estética desgastada, tipografía gótica y acento amarillo en PASE.</p>
+      </figcaption>
+    </figure>
+
+    <figure class="slide slide2">
+      <label for="s3">
+        <img src="PHOTO-2026-05-07-20-21-21 (1).jpg" alt="Logo circular JOF Ropa Urbana Tulcán Ecuador">
+      </label>
+      <figcaption>
+        <span class="badge-slide">02 · Identidad Urbana</span>
+        <h2>Logo JOF Ropa Urbana</h2>
+        <p>Sello circular con monograma en contraste blanco y negro sobre azul vibrante para marca urbana en Tulcán.</p>
+      </figcaption>
+    </figure>
+
+    <figure class="slide slide3">
+      <label for="s4">
+        <img src="PHOTO-2026-05-05-18-57-01 (1).jpg" alt="Logo FRESH con gajo cítrico y barra de color">
+      </label>
+      <figcaption>
+        <span class="badge-slide">03 · Branding y Color</span>
+        <h2>Logo FRESH</h2>
+        <p>Identidad visual con tipografía integrada en gajo cítrico y barra cromática de referencia.</p>
+      </figcaption>
+    </figure>
+
+    <figure class="slide slide4">
+      <div class="media-video">
+        <video controls preload="metadata" src="Oye, se te cayó... (1).mp4"></video>
+      </div>
+      <figcaption>
+        <span class="badge-slide">04 · Animación Stop-Motion</span>
+        <h2>Oye, se te cayó...</h2>
+        <p>Cortometraje animado en plastilina cuadro por cuadro, edición y montaje audiovisual.</p>
+      </figcaption>
+    </figure>
+
+    
+
+    <!-- 3. Puntos para ir a un proyecto en particular -->
+    <nav class="puntos" aria-label="Selector de proyectos">
+      <label for="s1" title="Manilla The Vago's Fest"></label>
+      <label for="s2" title="Logo JOF Ropa Urbana"></label>
+      <label for="s3" title="Logo FRESH"></label>
+      <label for="s4" title="Oye, se te cayó..."></label>
+     
+    </nav>
+  </section>
+
+  <!-- SERVICIOS: tres tarjetas en fila -->
+  <section class="servicios" id="servicios">
+    <h2 class="titulo-seccion">Qué hago</h2>
+
+    <article class="tarjeta">
+      <span class="icono">1</span>
+      <h3>Branding &amp; Gráfica</h3>
+      <p>Logotipos, paletas de color, manillas y piezas gráficas para eventos y marcas.</p>
+    </article>
+
+    <article class="tarjeta">
+      <span class="icono">2</span>
+      <h3>Video &amp; Animación</h3>
+      <p>Edición, colorización en DaVinci Resolve, dirección de cámara y proyectos en stop-motion.</p>
+    </article>
+
+    <article class="tarjeta">
+      <span class="icono">3</span>
+      <h3>Ilustración &amp; UI</h3>
+      <p>Ilustración digital en Krita y prototipado de interfaces visuales limpias en Figma.</p>
+    </article>
+  </section>
+
+  <!-- CONTACTO: formulario -->
+  <section class="contacto" id="contacto">
+    <h2 class="titulo-seccion">Contáctame</h2>
+    <form action="#">
+      <label for="nombre">Nombre</label>
+      <input type="text" id="nombre" placeholder="Tu nombre" required>
+
+      <label for="correo">Correo</label>
+      <input type="email" id="correo" placeholder="tucorreo@ejemplo.com" required>
+
+      <label for="mensaje">Mensaje</label>
+      <textarea id="mensaje" rows="4" placeholder="Cuéntame sobre tu proyecto o idea..." required></textarea>
+
+      <button type="submit">Enviar mensaje</button>
+    </form>
+  </section>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="pie">
+    <section class="pie-col">
+      <h3>Uli Carranco</h3>
+      <p>Diseño gráfico, audiovisual e ilustración con identidad propia.</p>
+    </section>
+    <nav class="pie-col">
+      <h3>Enlaces</h3>
+      <a href="index.html">Inicio</a><br>
+      <a href="#nosotros">Sobre mí</a><br>
+      <a href="#proyectos">Proyectos</a><br>
+      <a href="#servicios">Servicios</a>
+    </nav>
+    <section class="pie-col">
+      <h3>Ubicación y Contacto</h3>
+      <p>Tulcán, Carchi<br>Disponible para proyectos freelance</p>
+    </section>
+    <p class="derechos">© 2026 Uli Carranco. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+  <a class="whatsapp" href="https://w.app/ulicarranco" target="_blank" rel="noopener">
+    WhatsApp
+  </a>
+
+</body>
+</html>
